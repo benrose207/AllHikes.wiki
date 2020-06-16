@@ -72,8 +72,29 @@
 
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
 | `caption`    | string    |                       |
 | `user_id`    | integer   | not null, foreign key |
 | `trail_id`   | integer   | not null, foreign key |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
+
+## `trail conditions`
+
+| column name          | data type | details                   |
+|----------------------|-----------|---------------------------|
+| `id`                 | integer   | not null, primary key     |
+| `trail_condition`    | string    | not null, indexed, unique |
+| `created_at`         | datetime  | not null                  |
+| `updated_at`         | datetime  | not null                  |
+
+## `trail condition tagging`
+
+| column name          | data type | details               |
+|----------------------|-----------|-----------------------|
+| `id`                 | integer   | not null, primary key |
+| `review_id`          | integer   | not null, foreign key |
+| `trail_condition_id` | integer   | not null, foreign key |
+| `created_at`         | datetime  | not null              |
+| `updated_at`         | datetime  | not null              |
+
