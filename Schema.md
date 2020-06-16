@@ -19,6 +19,7 @@
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
+
 ## `parks`
 
 | column name     | data type | details               |
@@ -35,6 +36,7 @@
 | `longitude`     | float     | not null              |
 | `created_at`    | datetime  | not null              |
 | `updated_at`    | datetime  | not null              |
+
 
 ## `users`
 
@@ -54,6 +56,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+
 ## `reviews`
 
 | column name     | data type | details               |
@@ -68,6 +71,7 @@
 | `created_at`    | datetime  | not null              |
 | `updated_at`    | datetime  | not null              |
 
+
 ## `photos`
 
 | column name  | data type | details               |
@@ -79,6 +83,7 @@
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
+
 ## `trail conditions`
 
 | column name          | data type | details                   |
@@ -87,6 +92,7 @@
 | `trail_condition`    | string    | not null, indexed, unique |
 | `created_at`         | datetime  | not null                  |
 | `updated_at`         | datetime  | not null                  |
+
 
 ## `trail condition tagging`
 
