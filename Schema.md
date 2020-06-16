@@ -16,3 +16,12 @@
 | `difficulty`     | string    | not null                  |
 | `name`           | string    | not null, indexed, unique |
 | `park_id`        | integer   | not null, indexed         |
+
+## `parks`
+
+
+## `users`
+
+
+## `reviews`
+
