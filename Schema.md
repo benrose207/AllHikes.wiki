@@ -2,22 +2,22 @@
 
 ## `hikes`
 
-| column name      | data type | details                   |
-|------------------|-----------|---------------------------|
-| `id`             | integer   | not null, primary key     |
-| `summary`        | text      | not null                  |
-| `description`    | text      |                           |
-| `contact`        | text      |                           |
-| `distance`       | float     | not null                  |
-| `elevation_gain` | integer   | not null                  |
-| `route_type`     | string    | not null                  |
-| `longitude`      | float     | not null                  |
-| `latitude`       | float     | not null                  |
-| `difficulty`     | string    | not null                  |
-| `name`           | string    | not null, indexed, unique |
-| `park_id`        | integer   | not null, indexed         |
-| `created_at`     | datetime  | not null                  |
-| `updated_at`     | datetime  | not null                  |
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| `id`             | integer   | not null, primary key          |
+| `summary`        | text      | not null                       |
+| `description`    | text      |                                |
+| `contact`        | text      |                                |
+| `distance`       | float     | not null                       |
+| `elevation_gain` | integer   | not null                       |
+| `route_type`     | string    | not null                       |
+| `longitude`      | float     | not null                       |
+| `latitude`       | float     | not null                       |
+| `difficulty`     | string    | not null                       |
+| `name`           | string    | not null, indexed, unique      |
+| `park_id`        | integer   | not null, indexed, foreign key |
+| `created_at`     | datetime  | not null                       |
+| `updated_at`     | datetime  | not null                       |
 
 ## `parks`
 
