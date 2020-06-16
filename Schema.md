@@ -1,3 +1,5 @@
+# Postgres Database Schema
+
 ## `hikes`
 
 | column name      | data type | details                   |
