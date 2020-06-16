@@ -16,8 +16,8 @@
 | `difficulty`     | string    | not null                  |
 | `name`           | string    | not null, indexed, unique |
 | `park_id`        | integer   | not null, indexed         |
-| created_at       | datetime  | not null                  |
-| updated_at       | datetime  | not null                  |
+| `created_at`     | datetime  | not null                  |
+| `updated_at`     | datetime  | not null                  |
 
 ## `parks`
 
@@ -32,8 +32,8 @@
 | `park type`     | string    |                       |
 | `latitude`      | float     | not null              |
 | `longitude`     | float     | not null              |
-| created_at      | datetime  | not null              |
-| updated_at      | datetime  | not null              |
+| `created_at`    | datetime  | not null              |
+| `updated_at`    | datetime  | not null              |
 
 ## `users`
 
@@ -49,9 +49,9 @@
 | `state`           | string    |                           |
 | `country`         | string    |                           |
 | `about_me`        | text      |                           |
-| privacy           | boolean   | not null, default false   |
-| created_at        | datetime  | not null                  |
-| updated_at        | datetime  | not null                  |
+| `privacy`         | boolean   | not null, default false   |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 ## `reviews`
 
