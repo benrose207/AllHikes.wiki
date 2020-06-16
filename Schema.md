@@ -16,6 +16,8 @@
 | `difficulty`     | string    | not null                  |
 | `name`           | string    | not null, indexed, unique |
 | `park_id`        | integer   | not null, indexed         |
+| created_at       | datetime  | not null                  |
+| updated_at       | datetime  | not null                  |
 
 ## `parks`
 
@@ -30,9 +32,26 @@
 | `park type`     | string    |                       |
 | `latitude`      | float     | not null              |
 | `longitude`     | float     | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
 
 ## `users`
 
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `first name`      | string    | not null                  |
+| `last name`       | string    | not null                  |
+| `email`           | string    | not null, indexed, unique |
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `city`            | string    |                           |
+| `state`           | string    |                           |
+| `country`         | string    |                           |
+| `about_me`        | text      |                           |
+| privacy           | boolean   | not null, default false   |
+| created_at        | datetime  | not null                  |
+| updated_at        | datetime  | not null                  |
 
 ## `reviews`
 
