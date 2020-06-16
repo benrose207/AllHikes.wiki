@@ -27,9 +27,10 @@
 | `name`          | string    | not null              |
 | `acreage`       | integer   |                       |
 | `contact`       | string    |                       |
-| `helpful links` | array     |                       |
+| `helpful_links` | array     |                       |
+| `description    | text      | not null              |
 | `summary`       | text      | not null              |
-| `park type`     | string    |                       |
+| `park_type`     | string    |                       |
 | `latitude`      | float     | not null              |
 | `longitude`     | float     | not null              |
 | `created_at`    | datetime  | not null              |
