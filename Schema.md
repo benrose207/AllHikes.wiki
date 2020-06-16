@@ -1,5 +1,9 @@
 # Postgres Database Schema
 
+* [hikes](https://github.com/benrose207/AllHikes/wiki/Schema#hikes)
+* [parks](https://github.com/benrose207/AllHikes/wiki/Schema#parks)
+
+
 ## `hikes`
 
 | column name      | data type | details                        |
