@@ -67,3 +67,13 @@
 | `trail_id`      | integer   | not null, foreign key |
 | `created_at`    | datetime  | not null              |
 | `updated_at`    | datetime  | not null              |
+
+## `photos`
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `caption`    | string    |                       |
+| `user_id`    | integer   | not null, foreign key |
+| `trial_id`   | integer   | not null, foreign key |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
