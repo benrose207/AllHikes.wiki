@@ -1,7 +1,13 @@
 # Postgres Database Schema
 
+### Table of Contents
 * [hikes](https://github.com/benrose207/AllHikes/wiki/Schema#hikes)
 * [parks](https://github.com/benrose207/AllHikes/wiki/Schema#parks)
+* [users](https://github.com/benrose207/AllHikes/wiki/Schema#users)
+* [reviews](https://github.com/benrose207/AllHikes/wiki/Schema#reviews)
+* [photos](https://github.com/benrose207/AllHikes/wiki/Schema#photos)
+* [trail conditions](https://github.com/benrose207/AllHikes/wiki/Schema#trail-conditions)
+* [trail condition tagging](https://github.com/benrose207/AllHikes/wiki/Schema#trail-condition-tagging)
 
 
 ## `hikes`
