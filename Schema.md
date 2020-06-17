@@ -15,6 +15,7 @@
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |
+| `name`           | string    | not null, indexed, unique      |
 | `summary`        | text      | not null                       |
 | `description`    | text      |                                |
 | `contact`        | text      |                                |
@@ -24,7 +25,6 @@
 | `longitude`      | float     | not null                       |
 | `latitude`       | float     | not null                       |
 | `difficulty`     | string    | not null                       |
-| `name`           | string    | not null, indexed, unique      |
 | `park_id`        | integer   | not null, indexed, foreign key |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
