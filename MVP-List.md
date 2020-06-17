@@ -9,8 +9,8 @@
 1. A production README
 1. Hosting on Heroku
 1. Users can view information on individual hikes
-1. Users can view aggregated information on individual parks
 1. User profiles w/ ability to submit reviews/photos of hikes
+1. Users can view aggregated information on individual parks
 1. Search/explore: search by name for city, park, or hike; explore trails using map and filters
 
 ### Bonus Features
