@@ -29,6 +29,9 @@
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
+* index on `park_id`
+* index on `name, unique: true`
+
 
 ## `parks`
 
@@ -66,32 +69,42 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* note: user will also have profile picture, stored using ActiveStorage
+
 
 ## `reviews`
 
-| column name     | data type | details               |
-|-----------------|-----------|-----------------------|
-| `id`            | integer   | not null, primary key |
-| `rating`        | integer   | not null              |
-| `review`        | text      | not null              |
-| `activity`      | string    | not null              |
-| `activity_date` | date      | not null              |
-| `user_id`       | integer   | not null, foreign key |
-| `trail_id`      | integer   | not null, foreign key |
-| `created_at`    | datetime  | not null              |
-| `updated_at`    | datetime  | not null              |
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | integer   | not null, primary key          |
+| `rating`        | integer   | not null                       |
+| `review`        | text      | not null                       |
+| `activity`      | string    | not null                       |
+| `activity_date` | date      | not null                       |
+| `user_id`       | integer   | not null, indexed, foreign key |
+| `trail_id`      | integer   | not null, indexed  foreign key |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
+
+* index on `user_id`
+* index on `trail_id`
 
 
 ## `photos`
 
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `caption`    | string    |                       |
-| `user_id`    | integer   | not null, foreign key |
-| `trail_id`   | integer   | not null, foreign key |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `caption`    | string    |                                |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `trail_id`   | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index on `user_id`
+* index on `trail_id`
 
 
 ## `trail conditions`
@@ -103,14 +116,19 @@
 | `created_at`         | datetime  | not null                  |
 | `updated_at`         | datetime  | not null                  |
 
+* index on `trail_condition, unique: true`
+
 
 ## `trail condition tagging`
 
-| column name          | data type | details               |
-|----------------------|-----------|-----------------------|
-| `id`                 | integer   | not null, primary key |
-| `review_id`          | integer   | not null, foreign key |
-| `trail_condition_id` | integer   | not null, foreign key |
-| `created_at`         | datetime  | not null              |
-| `updated_at`         | datetime  | not null              |
+| column name          | data type | details                        |
+|----------------------|-----------|--------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `review_id`          | integer   | not null, indexed, foreign key |
+| `trail_condition_id` | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
 
+* index on `review_id`
+* index on `trail_condition_id`
+* index on `[review_id, trail_condition_id], unique: true`
