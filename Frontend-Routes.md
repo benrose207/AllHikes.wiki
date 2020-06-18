@@ -28,4 +28,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/members/:id/reviews`
   * `ReviewFeed`
     * `ReviewItem`
-
+* `/my/profile/edit`
+  * `ProfileForm`
