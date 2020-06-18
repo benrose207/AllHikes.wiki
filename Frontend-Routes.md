@@ -7,3 +7,25 @@ Our components are organized as follows:
     * `Footer`
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
+
+* `/`
+  * `Homepage`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/trail/:trail_name`
+  * `TrailComponent
+    * `ReviewForm`
+    * `ReviewFeed`
+      * `ReviewItem`
+* `/parks/:park_name`
+  * `ParkComponent`
+  * `TrailIndex`
+    * `TrailIndexItem`
+* `/members/:id`
+  * `ProfileComponent`
+* `/members/:id/reviews`
+  * `ReviewFeed`
+    * `ReviewItem`
+
