@@ -15,7 +15,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/signup`
   * `SessionForm`
 * `/trail/:trail_name`
-  * `TrailComponent
+  * `TrailComponent`
     * `ReviewForm`
     * `ReviewFeed`
       * `ReviewItem`
