@@ -22,8 +22,8 @@
 | `distance`       | float     | not null                       |
 | `elevation_gain` | integer   | not null                       |
 | `route_type`     | string    | not null                       |
-| `longitude`      | float     | not null                       |
-| `latitude`       | float     | not null                       |
+| `lng`            | float     | not null                       |
+| `lat`            | float     | not null                       |
 | `difficulty`     | string    | not null                       |
 | `park_id`        | integer   | not null, indexed, foreign key |
 | `created_at`     | datetime  | not null                       |
@@ -39,14 +39,16 @@
 |-----------------|-----------|-----------------------|
 | `id`            | integer   | not null, primary key |
 | `name`          | string    | not null              |
+| `state`         | string    | not null              |
+| `country`       | string    | not null              |
 | `acreage`       | integer   |                       |
 | `contact`       | string    |                       |
 | `helpful_links` | array     |                       |
 | `description    | text      | not null              |
 | `summary`       | text      | not null              |
 | `park_type`     | string    |                       |
-| `latitude`      | float     | not null              |
-| `longitude`     | float     | not null              |
+| `lat`           | float     | not null              |
+| `lng`           | float     | not null              |
 | `created_at`    | datetime  | not null              |
 | `updated_at`    | datetime  | not null              |
 
