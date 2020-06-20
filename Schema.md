@@ -44,7 +44,7 @@
 | `acreage`       | integer   |                       |
 | `contact`       | string    |                       |
 | `helpful_links` | array     |                       |
-| `description    | text      | not null              |
+| `description`   | text      | not null              |
 | `summary`       | text      | not null              |
 | `park_type`     | string    |                       |
 | `lat`           | float     | not null              |
