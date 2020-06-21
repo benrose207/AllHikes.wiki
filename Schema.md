@@ -25,6 +25,7 @@
 | `lng`            | float     | not null                       |
 | `lat`            | float     | not null                       |
 | `difficulty`     | string    | not null                       |
+| `usage`          | string    |                                |
 | `park_id`        | integer   | not null, indexed, foreign key |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
