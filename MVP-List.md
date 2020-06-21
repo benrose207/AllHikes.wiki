@@ -17,6 +17,7 @@
 ### 4. User profiles w/ ability to submit reviews/photos of hikes (06/27/2020, 1 days)
 * Users can view an update a dedicated profile page for their account
 * Users can leave reviews on individual hikes
+* Users can edit and delete reviews they have created
 * Users can upload photos for individual hikes
 ### 5. Users can view aggregated information on individual parks (06/29/2020, 2 days)
 * Users can view pages for individual parks, with park-specific information
