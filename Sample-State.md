@@ -11,8 +11,8 @@
                 distance: 5.6,
                 elevationGain: 1912,
                 routeType: "Out & Back",
-                longitude: 37.83276,
-                latitude: -119.49091,
+                lng: 37.83276,
+                lat: -119.49091,
                 difficulty: "hard",
                 parkId: 3
             },
@@ -25,8 +25,8 @@
                 distance: 4.3,
                 elevationGain: 984,
                 routeType: "Loop",
-                longitude: 37.9006,
-                latitude: -122.24968,
+                lng: 37.9006,
+                lat: -122.24968,
                 difficulty: "moderate",
                 parkId: 7
             }
@@ -40,8 +40,8 @@
                 description: "With over 3.5 million yearly visitors from throughout the world, the iconic Yosemite National Park is known for some of the most beautiful hikes and landscapes in the United States. There are over 800 miles of trails to explore through Yosemite Valley, Tuolumne Meadows, and Wawona. Yosemite has so much to see including the sequoias, the flower filed meadows and valleys left behind from the glaciers, the highest waterfall in the United States, and the spectacular Half Dome and El Capitan.",
                 summary: "Looking for a great trail in Yosemite National Park, California? AllTrails has 249 great hiking trails, running trails, views trails and more, with hand-curated trail maps and driving directions as well as detailed reviews and photos from hikers, campers, and nature lovers like you. Start checking them out and you'll be out on the trail in no time!",
                 parkType: "national",
-                latitude: 37.83,
-                longitude: -119.5
+                lat: 37.83,
+                lng: -119.5
             },
             7: {
                 id: 7,
@@ -51,8 +51,8 @@
                 description: "Tilden Regional Park, also known as Tilden Park, is a 2,079-acre regional park in the East Bay, part of the San Francisco Bay Area in California. It is between the Berkeley Hills and San Pablo Ridge. In addition to major areas of wilderness, the park includes several developed features, including environmental education areas, extensive botanical garden, swimming lake, golf course, model farm, miniature train, merry-go-round, and event venue. ",
                 summary: "Looking for a great trail in Tilden Regional Park, California? AllTrails has 50 great hiking trails, running trails, mountain biking trails and more, with hand-curated trail maps and driving directions as well as detailed reviews and photos from hikers, campers, and nature lovers like you. Start checking them out and you'll be out on the trail in no time!",
                 parkType: "regional",
-                latitude: 37.91644,
-                longitude: -122.26278
+                lat: 37.91644,
+                lng: -122.26278
             }
         },
         users: {
