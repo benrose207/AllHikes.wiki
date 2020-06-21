@@ -172,3 +172,17 @@
 * index on `feature_id`
 * `feature_id` references` features tables
 * `[hike_id, feature_id], unique: true`
+
+
+## helpful_links
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `url`        | string    | not null                       |
+| `type`       | string    | not null                       |
+| `park_id`    | integer   | not null, indexed, foreign_key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index on `park_id`
+* `park_id` references `parks` table
