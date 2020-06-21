@@ -6,8 +6,10 @@
 * [users](https://github.com/benrose207/AllHikes/wiki/Schema#users)
 * [reviews](https://github.com/benrose207/AllHikes/wiki/Schema#reviews)
 * [photos](https://github.com/benrose207/AllHikes/wiki/Schema#photos)
-* [trail conditions](https://github.com/benrose207/AllHikes/wiki/Schema#trail-conditions)
-* [trail condition tagging](https://github.com/benrose207/AllHikes/wiki/Schema#trail-condition-tagging)
+* [tags](https://github.com/benrose207/AllHikes/wiki/Schema#tags)
+* [taggable](https://github.com/benrose207/AllHikes/wiki/Schema#taggable)
+* [features](https://github.com/benrose207/AllHikes/wiki/Schema#features)
+* [hike_features](https://github.com/benrose207/AllHikes/wiki/Schema#hike-features)
 
 
 ## `hikes`
