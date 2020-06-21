@@ -9,12 +9,12 @@
                 description: "Centrally located at an elevation of 10,850' Yosemite's Mount Hoffman provides one of the best overall views of the park. The short hiking distance make this a popular hike. The trail to May Lake is a short and pleasant climb. From May Lake the official trail disappears and becomes somewhat steeper and there are several use trails to the summit. Route finding isn't difficult, but there is a section of loose rock to deal with.",
                 contact: "Yosemite Wilderness Center (209) 372-0740",
                 distance: 5.6,
-                elevation_gain: 1912,
-                route_type: "Out & Back",
+                elevationGain: 1912,
+                routeType: "Out & Back",
                 longitude: 37.83276,
                 latitude: -119.49091,
                 difficulty: "hard",
-                park_id: 3
+                parkId: 3
             },
             4: {
                 id: 4,
@@ -23,12 +23,12 @@
                 description: "",
                 contact: "",
                 distance: 4.3,
-                elevation_gain: 984,
-                route_type: "Loop",
+                elevationGain: 984,
+                routeType: "Loop",
                 longitude: 37.9006,
                 latitude: -122.24968,
                 difficulty: "moderate",
-                park_id: 7
+                parkId: 7
             }
         },
         parks: {
@@ -39,7 +39,7 @@
                 contact: "209-372-0200",
                 description: "With over 3.5 million yearly visitors from throughout the world, the iconic Yosemite National Park is known for some of the most beautiful hikes and landscapes in the United States. There are over 800 miles of trails to explore through Yosemite Valley, Tuolumne Meadows, and Wawona. Yosemite has so much to see including the sequoias, the flower filed meadows and valleys left behind from the glaciers, the highest waterfall in the United States, and the spectacular Half Dome and El Capitan.",
                 summary: "Looking for a great trail in Yosemite National Park, California? AllTrails has 249 great hiking trails, running trails, views trails and more, with hand-curated trail maps and driving directions as well as detailed reviews and photos from hikers, campers, and nature lovers like you. Start checking them out and you'll be out on the trail in no time!",
-                park_type: "national",
+                parkType: "national",
                 latitude: 37.83,
                 longitude: -119.5
             },
@@ -50,7 +50,7 @@
                 contact: "",
                 description: "Tilden Regional Park, also known as Tilden Park, is a 2,079-acre regional park in the East Bay, part of the San Francisco Bay Area in California. It is between the Berkeley Hills and San Pablo Ridge. In addition to major areas of wilderness, the park includes several developed features, including environmental education areas, extensive botanical garden, swimming lake, golf course, model farm, miniature train, merry-go-round, and event venue. ",
                 summary: "Looking for a great trail in Tilden Regional Park, California? AllTrails has 50 great hiking trails, running trails, mountain biking trails and more, with hand-curated trail maps and driving directions as well as detailed reviews and photos from hikers, campers, and nature lovers like you. Start checking them out and you'll be out on the trail in no time!",
-                park_type: "regional",
+                parkType: "regional",
                 latitude: 37.91644,
                 longitude: -122.26278
             }
