@@ -1,4 +1,6 @@
 ```js
+const sampleState = 
+
 {
     entities: {
         hikes: {
@@ -37,11 +39,6 @@
                 name: "Yosemite National Park",
                 acreage: 759620,
                 contact: "209-372-0200",
-                helpfulLinks: {
-                    facebook: "http://www.facebook.com/YosemiteNPS",
-                    twitter: "http://www.twitter.com/YosemiteNPS",
-                    website: "http://www.nps.gov/yose/"
-                },
                 description: "With over 3.5 million yearly visitors from throughout the world, the iconic Yosemite National Park is known for some of the most beautiful hikes and landscapes in the United States. There are over 800 miles of trails to explore through Yosemite Valley, Tuolumne Meadows, and Wawona. Yosemite has so much to see including the sequoias, the flower filed meadows and valleys left behind from the glaciers, the highest waterfall in the United States, and the spectacular Half Dome and El Capitan.",
                 summary: "Looking for a great trail in Yosemite National Park, California? AllTrails has 249 great hiking trails, running trails, views trails and more, with hand-curated trail maps and driving directions as well as detailed reviews and photos from hikers, campers, and nature lovers like you. Start checking them out and you'll be out on the trail in no time!",
                 park_type: "national",
@@ -53,9 +50,6 @@
                 name: "Tilden Regional Park",
                 acreage: 2079,
                 contact: "",
-                helpfulLinks: {
-                    website: "http://www.ebparks.org/parks/tilden.htm"
-                },
                 description: "Tilden Regional Park, also known as Tilden Park, is a 2,079-acre regional park in the East Bay, part of the San Francisco Bay Area in California. It is between the Berkeley Hills and San Pablo Ridge. In addition to major areas of wilderness, the park includes several developed features, including environmental education areas, extensive botanical garden, swimming lake, golf course, model farm, miniature train, merry-go-round, and event venue. ",
                 summary: "Looking for a great trail in Tilden Regional Park, California? AllTrails has 50 great hiking trails, running trails, mountain biking trails and more, with hand-curated trail maps and driving directions as well as detailed reviews and photos from hikers, campers, and nature lovers like you. Start checking them out and you'll be out on the trail in no time!",
                 park_type: "regional",
@@ -106,25 +100,83 @@
                 trailId: 1
             }
         },
-        trailConditions: {
+        tags: {
             2: {
                 id: 2,
-                trailCondition: "rocky"
+                name: "rocky",
+                type: "obstacle"
             },
             3: {
                 id: 3,
-                trailCondition: "muddy"
+                name: "muddy",
+                type: "obstacle"
             },
             4: {
                 id: 4,
-                trailCondition: "bugs"
+                name: "hiking",
+                type: "activity"
+            },
+            5: {
+                id: 5,
+                name: "camping",
+                type: "activity"
             }
         },
-        trailConditionTagging: {
+        taggable: {
+            8: {
+                id: 8,
+                tagId: 2,
+                taggableId: 75,
+                taggableType: "Review"
+            },
+            14: {
+                id: 14,
+                tagId: 4,
+                taggableId: 75,
+                taggableType: "Review"
+            },
             45: {
                 id: 45,
-                reviewId: 75,
-                trailConditionId: 2
+                tagId: 4,
+                taggableId: 1,
+                taggableType: "Hike"
+            },
+        },
+        features: {
+            1: {
+                id: 1,
+                name: "lake"
+            },
+            2: {
+                id: 2,
+                name: "wildflowers"
+            }
+        },
+        hikeFeatures: {
+            4: {
+                id: 4,
+                hikeId: 1,
+                featureId: 1
+            }
+        },
+        helpfulLinks: {
+            1: {
+                id: 1,
+                url: "http://www.facebook.com/YosemiteNPS",
+                type: "facebook",
+                parkId: 3
+            },
+            2: {
+                id: 2,
+                url: "http://www.nps.gov/yose/",
+                type: "website",
+                parkId: 3
+            },
+            3: {
+                id: 3,
+                url: "http://www.ebparks.org/parks/tilden.htm",
+                type: "website",
+                parkId: 7
             }
         }
     },
