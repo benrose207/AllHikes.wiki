@@ -1,6 +1,4 @@
 ```js
-const sampleState = 
-
 {
     entities: {
         hikes: {
