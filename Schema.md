@@ -31,6 +31,7 @@
 | `updated_at`     | datetime  | not null                       |
 
 * index on `park_id`
+* `park_id` references `parks` table
 * index on `name, unique: true`
 
 
@@ -74,6 +75,7 @@
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+* `privacy, default: false` 
 * note: user will also have profile picture, stored using ActiveStorage
 
 
@@ -87,12 +89,14 @@
 | `activity`      | string    | not null                       |
 | `activity_date` | date      | not null                       |
 | `user_id`       | integer   | not null, indexed, foreign key |
-| `trail_id`      | integer   | not null, indexed  foreign key |
+| `hike_id`       | integer   | not null, indexed  foreign key |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
 * index on `user_id`
-* index on `trail_id`
+* `user_id` references `user` table
+* index on `hike_id`
+* `hike_id` references `hike` table
 
 
 ## `photos`
@@ -102,36 +106,67 @@
 | `id`         | integer   | not null, primary key          |
 | `caption`    | string    |                                |
 | `user_id`    | integer   | not null, indexed, foreign key |
-| `trail_id`   | integer   | not null, indexed, foreign key |
+| `hike_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 * index on `user_id`
-* index on `trail_id`
+* `user_id` references `user` table
+* index on `hike_id`
+* `hike_id` references `hike` table
 
 
-## `trail conditions`
+## `tags`
 
-| column name          | data type | details                   |
-|----------------------|-----------|---------------------------|
-| `id`                 | integer   | not null, primary key     |
-| `trail_condition`    | string    | not null, indexed, unique |
-| `created_at`         | datetime  | not null                  |
-| `updated_at`         | datetime  | not null                  |
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `name`       | string    | not null              |
+| `type`       | string    | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
 
-* index on `trail_condition, unique: true`
+
+## `taggable`
+
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | integer   | not null, primary key          |
+| `tag_id`        | integer   | not null, indexed, foreign key |
+| `taggable_id`   | integer   | not null, indexed, foreign key |
+| `taggable_type` | string    | not null                       |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
+
+* index on `tag_id`
+* `tag_id` references `tags` table
+* index on `taggable_id`
+* polymorphic association with `hikes` and `reviews` tables. `taggable_id` and `taggable_type` reference these two tables.
+* `[tag_id, taggable_id, taggable_type], unique: true`
 
 
-## `trail condition tagging`
+## `features`
 
-| column name          | data type | details                        |
-|----------------------|-----------|--------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `review_id`          | integer   | not null, indexed, foreign key |
-| `trail_condition_id` | integer   | not null, indexed, foreign key |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `name`       | string    | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
 
-* index on `review_id`
-* index on `trail_condition_id`
-* index on `[review_id, trail_condition_id], unique: true`
+
+## `hike_features`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `hike_id`    | integer   | not null, indexed, foreign_key |
+| `feature_id` | integer   | not null, indexed, foreign_key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index on `hike_id`
+* `hike_id` references `hikes` table
+* index on `feature_id`
+* `feature_id` references` features tables
+* `[hike_id, feature_id], unique: true`
