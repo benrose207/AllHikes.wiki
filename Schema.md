@@ -9,7 +9,7 @@
 * [tags](https://github.com/benrose207/AllHikes/wiki/Schema#tags)
 * [taggable](https://github.com/benrose207/AllHikes/wiki/Schema#taggable)
 * [features](https://github.com/benrose207/AllHikes/wiki/Schema#features)
-* [hike_features](https://github.com/benrose207/AllHikes/wiki/Schema#hike-features)
+* [hike_features](https://github.com/benrose207/AllHikes/wiki/Schema#hike_features)
 
 
 ## `hikes`
