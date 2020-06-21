@@ -25,6 +25,8 @@
 ### `reviews`
 * `GET /api/reviews` - return relevant reviews (filtered by `data/params`)
 * `POST /api/reviews` - create review
+* `PATCH /api/reviews/:id` - edit existing review
+* `DELETE /api/reviews/:id` - delete existing review
 
 ### `photos`
 * `GET /api/photos` - return relevant photos (filtered by `data/params`)
