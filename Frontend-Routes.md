@@ -14,12 +14,12 @@ The following routes, defined in `App`, will render components between `MainNav`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/trail/:trail_name`
+* `/trail/:trailName`
   * `TrailComponent`
     * `ReviewForm`
     * `ReviewFeed`
       * `ReviewItem`
-* `/parks/:park_name`
+* `/parks/:parkName`
   * `ParkComponent`
   * `TrailIndex`
     * `TrailIndexItem`
