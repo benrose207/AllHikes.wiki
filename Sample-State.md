@@ -87,7 +87,7 @@
                 activity: "hiking",
                 activityDate: "2020-06-16",
                 userId: 18,
-                trailId: 1
+                hikeId: 1
             }
         },
         photos: {
@@ -95,7 +95,7 @@
                 id: 136,
                 caption: "View from the top",
                 userId: 18,
-                trailId: 1
+                hikeId: 1
             }
         },
         tags: {
@@ -118,6 +118,16 @@
                 id: 5,
                 name: "camping",
                 type: "activity"
+            },
+            6: {
+                id: 6,
+                name: "lake",
+                type: "feature"
+            },
+            7: {
+                id: 7,
+                name: "wildflowers",
+                type: "feature"
             }
         },
         taggable: {
@@ -139,22 +149,11 @@
                 taggableId: 1,
                 taggableType: "Hike"
             },
-        },
-        features: {
-            1: {
-                id: 1,
-                name: "lake"
-            },
-            2: {
-                id: 2,
-                name: "wildflowers"
-            }
-        },
-        hikeFeatures: {
-            4: {
-                id: 4,
-                hikeId: 1,
-                featureId: 1
+            49: {
+                id: 49,
+                tagId: 6,
+                taggableId: 1,
+                taggableType: "Hike"
             }
         },
         helpfulLinks: {
@@ -182,8 +181,7 @@
         loading: true/false
     },
     errors: {
-        login: ["Incorrect username or password"],
-        signup: ["Email has already been used"],
+        session: ["Incorrect username or password", "Email has already been used"],
         reviewForm: ["Review text cannot be blank"]
     },
     session: { currentUserId: 18}
