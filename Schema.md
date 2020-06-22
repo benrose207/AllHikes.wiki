@@ -147,33 +147,6 @@
 * `[tag_id, taggable_id, taggable_type], unique: true`
 
 
-## `features`
-
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `name`       | string    | not null              |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
-
-
-## `hike_features`
-
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key          |
-| `hike_id`    | integer   | not null, indexed, foreign_key |
-| `feature_id` | integer   | not null, indexed, foreign_key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
-
-* index on `hike_id`
-* `hike_id` references `hikes` table
-* index on `feature_id`
-* `feature_id` references` features tables
-* `[hike_id, feature_id], unique: true`
-
-
 ## helpful_links
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
