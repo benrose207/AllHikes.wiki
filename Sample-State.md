@@ -102,32 +102,32 @@
             2: {
                 id: 2,
                 name: "rocky",
-                type: "obstacle"
+                tag_type: "obstacle"
             },
             3: {
                 id: 3,
                 name: "muddy",
-                type: "obstacle"
+                tag_type: "obstacle"
             },
             4: {
                 id: 4,
                 name: "hiking",
-                type: "activity"
+                tag_type: "activity"
             },
             5: {
                 id: 5,
                 name: "camping",
-                type: "activity"
+                tag_type: "activity"
             },
             6: {
                 id: 6,
                 name: "lake",
-                type: "feature"
+                tag_type: "feature"
             },
             7: {
                 id: 7,
                 name: "wildflowers",
-                type: "feature"
+                tag_type: "feature"
             }
         },
         taggable: {
@@ -160,19 +160,19 @@
             1: {
                 id: 1,
                 url: "http://www.facebook.com/YosemiteNPS",
-                type: "facebook",
+                link_type: "facebook",
                 parkId: 3
             },
             2: {
                 id: 2,
                 url: "http://www.nps.gov/yose/",
-                type: "website",
+                link_type: "website",
                 parkId: 3
             },
             3: {
                 id: 3,
                 url: "http://www.ebparks.org/parks/tilden.htm",
-                type: "website",
+                link_type: "website",
                 parkId: 7
             }
         }
