@@ -122,7 +122,7 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `name`       | string    | not null              |
-| `type`       | string    | not null              |
+| `tag_type`   | string    | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
@@ -150,7 +150,7 @@
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
 | `url`        | string    | not null                       |
-| `type`       | string    | not null                       |
+| `link_type`  | string    | not null                       |
 | `park_id`    | integer   | not null, indexed, foreign_key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
