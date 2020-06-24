@@ -8,8 +8,6 @@
 * [photos](https://github.com/benrose207/AllHikes/wiki/Schema#photos)
 * [tags](https://github.com/benrose207/AllHikes/wiki/Schema#tags)
 * [taggable](https://github.com/benrose207/AllHikes/wiki/Schema#taggable)
-* [features](https://github.com/benrose207/AllHikes/wiki/Schema#features)
-* [hike_features](https://github.com/benrose207/AllHikes/wiki/Schema#hike_features)
 * [helpful_links](https://github.com/benrose207/AllHikes/wiki/Schema#helpful_links)
 
 
