@@ -1,6 +1,6 @@
 Welcome to the AllHikes wiki!
 
-* [Placeholder for live project link]()
+* [AllHikes live site](http://all-hikes.herokuapp.com)
 
 # AllHikes Design Documents
 * [MVP List](https://github.com/benrose207/AllHikes/wiki/MVP-List)
