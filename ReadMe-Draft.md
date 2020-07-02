@@ -10,7 +10,7 @@ The AllHikes backend is built using the Ruby on Rails framework, a PostgreSQL da
 ## Features
 
 ### Re-usable Reviews and Photos components
-These needed to be displayed both on individual hike pages, but also in a user's profile page. In order to minimize repeated code, I create one component for each of these two "feeds", and made them flexible enough to plug in on either page, so that they would pull only the appropriate data, but the presentational component and css would remain the same.
+On AllHikes, users can view reviews and photos for any given hike, but can also view their own reviews and photo uploads in their user profiles. Because the core UI/UX of both of these component versions was the same, and in order to minimize repeated code, I created a set of components for reviews and for photos, and made adjustments to the relevant API calls and redux cycle steps so that these could be reused, and would fetch the appropriate data depending on the page in question.
 
 
 ### Photos Storage
