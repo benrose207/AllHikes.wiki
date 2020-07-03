@@ -28,6 +28,34 @@ User Profile page
     : null}
 ...
 ```
+This allows me to filter my reviews dynamically using a single container... 
+```js
+  Object.values(state.entities.photos).filter(photo => photo[ownProps.idType] === ownProps.contentId)
+```
+and ultimately make keep a single presentational component with one AJAX call that responds to either page:
+```js
+Photos Feed component
+...
+  componentDidMount() {
+    let contentType
+
+    if (this.props.location.pathname.includes("hikes")){
+        contentType = "hikes";
+    } else {
+        contentType = "users";
+    }
+        
+    this.props.fetchPhotos(contentType, this.props.match.params[this.props.idType])
+ }
+
+PhotosAPIUtil
+export const fetchPhotos = (contentType, id) => {
+    return $.ajax({
+        url: `/api/${contentType}/${id}/photos`,
+        method: "GET"
+    })
+}
+```
 
 
 ### Photos Storage
