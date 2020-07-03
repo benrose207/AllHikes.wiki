@@ -12,6 +12,10 @@ The AllHikes backend is built using the Ruby on Rails framework, a PostgreSQL da
 ### Re-usable Reviews and Photos components
 On AllHikes, users can view reviews and photos for any given hike, but can also view their own reviews and photo uploads in their user profiles. Because the core UI/UX of both of these component versions was the same, and in order to minimize repeated code, I created a set of components for reviews and for photos, and made adjustments to the relevant API calls and redux cycle steps so that these could be reused, and would fetch the appropriate data depending on the page in question.
 
+```js
+const test = { testing: true }
+```
+
 
 ### Photos Storage
 AllHikes allows users to upload individual or multiple photos for any given hike. These photos are then displayed on the hike page, and are also accessible within a user's profile, where they can see all the photos they have uploaded to the site. This flexibility presented an initial challenge when designing the database schema for this project, as the AWS photos could not simply be stored as direct relationship to an individual table. To solve this, I created a separate table in the database specifically to store each image uploaded to the site. This design also only allows 1 photo to be associated with each row in the photos table, which means that relevant metadata can easily be stored for each photo (e.g. captions), and selections of photos can be queried easily by referencing the foreign keys for hikes and users. Additionally, because the photos are directly associated with a hike or a user, I can initially load hike pages and user profiles without including any of the more taxing photo loading until the user specifically clicks on the tab to display photos. Separating the concerns into different tables and storage ultimately allows the pages to be more performant, more detailed data to be stored, and photo components to be re-used more easily across the site. 
